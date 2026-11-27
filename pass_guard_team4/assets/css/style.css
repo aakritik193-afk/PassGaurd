@@ -1,0 +1,131 @@
+
+
+.nav-box {
+ 	background-color: #003366; 
+    	color: white;              
+    	padding: 15px;
+    	border: 3px solid white;   
+    	border-radius: 12px;       
+    	width: 400px;
+    	margin: 20px 0;
+    	display: block;          
+}
+
+.nav-box a {
+    	color: white;
+    	text-decoration: none;
+    	font-size: 20px;
+    	display: block;
+    	margin-bottom: 10px;
+}
+
+.nav-box a:hover {
+    	text-decoration: underline;
+}
+
+body {
+	background-color :  #FFFDD0;
+    	font-family: "Times New Roman", serif;
+    	margin: 0px;
+    	padding:0px;
+    	box-sizing:border-box;
+     
+}
+
+.nav-box h3 {
+    	margin-top: 0px;
+}
+
+a {
+	color: white;
+}
+
+.link {
+      	color:#800000;
+}
+
+table {
+    	width: 100%;                 
+    	border-collapse: collapse;   
+    	background-color: #ADD8E6;  
+    	border: 4px solid white;   
+    	font-family: "Times New Roman", serif;
+}
+table th, table td {
+    	border: 2px solid white;    
+    	padding: 10px;              
+    	color: black;             
+    	text-align: left;           
+}
+
+table th {
+    	background-color: #003366;  
+    	color: white;               
+}
+
+.table-info {
+	margin-top: 15px;
+}
+
+
+.header-underline {
+    	display: block;
+    	margin-left: -10px;   
+    	width: 300px;        
+    	margin-top: -20px;
+    	padding-left: 10px;   
+    	padding: 10px;
+}
+
+.logo {
+  	display: block;
+  	margin-left: 85px;
+  	padding-left: 20px;
+  	width: 150px;
+}
+
+.logo-stack {
+  	display: flex;
+  	flex-direction: column;  
+  	align-items: flex-start;  
+  	margin-left: -10px;       
+}
+
+.passguard-text {
+  	width: 400px;            
+  	margin-top: -5px;
+  	margin-left:-20px         
+}
+
+.textbox{
+	margin-top: -30px;
+	max-width:1000px;
+	padding: 15px;
+	font-size:20px;
+}
+
+
+.hanging-knight{
+    	position:fixed;
+    	top:0px;
+    	right:16px;
+    	width: 250px;
+    	z-index:10;
+    
+    }
+
+#hang {
+    	position: absolute;
+    	top: 0;
+    	right: 16px;
+    	width: 250px;
+    	z-index: 10;
+}
+
+.title{
+	text-align: center;
+}
+ 
+
+
+  

@@ -1,0 +1,238 @@
+
+/*
+Student: Noor Al Huda Khan | ID: 424005922 | Team: 4
+
+Colours: Black, navy, purple, lavender and white.
+*/
+
+/* CONTRAST: The dark background makes the light text easier to read. */
+body {
+   	margin: 0;
+    	padding: 18px;
+    	background: #08080d;
+    	color: #f1eff7;
+    	font-family: Arial, sans-serif;
+}
+
+/* ALIGNMENT: The grid creates the three main columns of the page. */
+.layout {
+    	display: grid;
+    	grid-template-columns: 180px 1fr 180px;
+    	gap: 14px;
+    	max-width: 1300px;
+    	margin: auto;
+}
+
+/* The header stretches across all three columns. */
+.header {
+    	grid-column: 1 / 4;
+    	display: grid;
+    	grid-template-columns: 1fr auto;
+    	align-items: center;
+    	padding: 12px;
+    	background: #17152b;
+    	border: 1px solid #393252;
+}
+
+/* The logo and website name are beside each other */
+.logo {
+    	display: grid;
+    	grid-template-columns: 65px 1fr;
+    	align-items: center;
+    	gap: 10px;
+}
+
+/* The logo image keeps its size and fits inside its space. */
+.logo img {
+    	width: 65px;
+    	height: 65px;
+    	object-fit: contain;
+}
+
+/* The website title has no extra space around it */
+.logo h1 {
+    	margin: 0;
+    color: #b29edc;
+}
+
+/* The small text under the website title is made smaller */
+.logo p {
+    font-size: 12px;
+}
+
+/* The small message in the header uses the lavender colour */
+.header-note {
+    	color: #b29edc;
+    	font-size: 11px;
+}
+
+/* REPETITION: The navigation and sidebar reuse the same background and border. */
+.nav,
+.sidebar {
+    	padding: 12px;
+    	background: #17152b;
+	    border: 1px solid #393252;
+}
+
+/* The navigation and sidebar headings use the same colour and size. */
+.nav h2,
+.sidebar h2 {
+    	color: #b29edc;
+    	font-size: 17px;
+}
+
+/* Navigation links appear one below another. */
+.nav a {
+    	display: block;
+    	padding: 8px;
+    	margin: 5px 0;
+    	color: white;
+    	font-size: 13px;
+    	text-decoration: none;
+}
+
+/* The current page and hovered link get a different background. */
+.nav a:hover,
+.nav .current-page {
+    	background: #29234d;
+}
+
+/* The main content occupies the middle column. */
+.content {
+    	grid-column: 2;
+    	min-width: 0;
+    	padding: 18px;
+    	background: #11101d;
+    	border: 1px solid #393252;
+}
+
+/* The small subheading is highlighted and made bold. */
+.subheading {
+    color: #b29edc;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* The main introduction heading is made larger. */
+.intro h2 {
+    font-size: 28px;
+}
+
+/* The introduction text has readable spacing and size. */
+.intro p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* The tagline is highlighted using lavender and bold text. */
+.tagline {
+    color: #b29edc;
+    font-weight: bold;
+}
+
+/* Space is reduced below the checklist heading. */
+.tips h2 {
+    margin-bottom: 5px;
+}
+
+/* The short description under the checklist heading is smaller. */
+.tips > p {
+    font-size: 13px;
+    color: #bdb6ce;
+}
+
+/* PROXIMITY: Related security tips are grouped together in one card grid */
+/* If 200px changes to 300px, each card needs more space so fewer cards fit in one row. */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+/* REPETITION: Every card uses the same layout, spacing and style */
+.card {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background: #17152b;
+    border: 1px solid #514477;
+}
+
+/* The card icons are given the same width and height. */
+.card img {
+    width: 45px;
+    height: 45px;
+}
+
+/* The card headings use a consistent size. */
+.card h3 {
+    font-size: 15px;
+}
+
+/* The card descriptions are kept small  */
+.card p {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #d7d3e2;
+}
+
+/* The reminder and quick tip boxes share the same background and spacing. */
+.reminder,
+.tip_box {
+    margin-top: 15px;
+    padding: 12px;
+    background: #211c3a;
+}
+
+/* The reminder gets a lavender line on its left side. */
+.reminder {
+    border-left: 3px solid #b29edc;
+}
+
+/* The reminder and quick tip headings use the same colour and size. */
+.reminder h2,
+.tip_box h3 {
+    color: #c7b5f0;
+    font-size: 16px;
+}
+
+/* The reminder and quick tip descriptions use readable text spacing. */
+.reminder p,
+.tip_box p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* The sidebar link is white so it stands out against the dark background */
+.sidebar a {
+    	color: white;
+    	font-size: 13px;
+}
+
+/* The footer stretches across all three columns. */
+.footer {
+    	grid-column: 1 / 4;
+    	padding: 10px;
+    	background: #17152b;
+    	border: 1px solid #393252;
+    	text-align: center;
+    	font-size: 12px;
+}
+
+/* The audio section has spacing and a matching background. */
+.audio-section {
+    	margin-top: 15px;
+    	padding: 12px;
+    	background: #17152b;
+    	border: 1px solid #393252;
+}
+
+/* The audio player fits inside the content area. */
+.audio-section audio {
+    width: 100%;
+}
+
+
+ 

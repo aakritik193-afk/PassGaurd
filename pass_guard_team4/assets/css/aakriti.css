@@ -1,0 +1,323 @@
+/*
+Name: Aakriti Khadka 
+Student ID: 748002922
+Team: 4
+*/
+
+/*
+Colour Palette:
+#DCC7AA - Beige background
+#D3968C - Main content background
+#A66B78 - Navigation and footer
+#800000 - Maroon headings and borders
+#FFFDD0 - Cream card and table backgrounds
+White - Text on dark backgrounds
+*/
+
+header {
+    	text-align: center;
+    	padding: 20px;
+    	font-size: 20px;
+}
+
+/* Makes padding and borders part of an element's total width and height */
+
+* {
+   box-sizing: border-box;}
+
+
+/* Gives the navigation area a maroon-pink background and white text */
+.nav-box {
+    	background-color: #A66B78;
+    	color: white;
+    	padding: 20px;
+    	margin: 0;}
+
+
+/* Styles navigation links and displays each link on its own line */
+.nav-box a { 
+    	color: white;
+    	text-decoration: none;
+    	font-size: 20px;
+    	display: block;
+    	margin-bottom: 10px;
+}
+
+
+/* Underlines navigation links when the mouse hovers over*/ 
+
+.nav-box a:hover {
+    	text-decoration: underline;
+}
+
+
+/* Sets the page background and font and removes default spacing */ 
+
+body {
+    	background-color: #DCC7AA;
+    	font-family: "Times New Roman", serif;
+    	margin: 0px;
+    	padding: 0px;
+    	box-sizing: border-box;
+}
+
+/* Removes extra space above headings inside the navigation */
+
+
+.nav-box h3 {
+    		margin-top: 0px;
+}
+
+/* Sets the default colour of links to white */
+
+a {
+   color: white;
+}
+
+
+/* Gives selected headings and text a maroon colour */
+.link {
+    	color: #800000;
+}
+
+
+/* Uses Grid to center the two logo images vertically */
+
+
+.logo-stack {
+    	display: grid;
+    	justify-items: center;
+}
+
+
+/* Controls the width of the main logo image */
+
+.logo {
+   	 width: 120px;
+}
+
+
+/* Sets the width of the PassGuard text logo and adds spacing */
+
+
+.passguard-text {
+    	width: 300px;
+   	 margin-top: 5px;
+}
+
+/* Centers elements that use the title class */
+.title {
+    	text-align: center;
+}
+
+/* Main grid layout*/
+
+
+/* ALIGNMENT: Uses CSS Grid to arrange the header, navigation, content and footer */
+
+
+.page-layout {
+    	display: grid;
+    	grid-template-columns: 250px minmax(0, 1fr);
+    	grid-template-rows: auto 1fr auto;
+   	gap: 0;
+    	align-items: stretch;
+}
+
+/* Places the header across both grid columns in the first row */
+
+header {
+    	grid-column: 1 / 3;
+    	grid-row: 1;
+}
+
+
+/* Positions the navigation in the first column of the second row */
+.nav-box {
+    	grid-column: 1;
+    	grid-row: 2;
+}
+
+/* Positions the main content in the second column of the second row */
+
+.aakriti-content {
+    	grid-column: 2;
+    	grid-row: 2;
+}
+
+
+
+
+/* Placing  the footer across both columns in the last grid row */
+footer {
+   	 grid-column: 1 / 3;
+    	grid-row: 3;
+}
+
+
+
+
+/* CONTRAST: i used  a soft background to distinguish the main content from the navigation */
+
+.aakriti-content {
+    	background-color: #D3968C;
+    	width: 100%;
+    	margin: 0;
+    	padding: 30px;
+    	border: none;
+    	border-radius: 0;
+}
+
+
+
+/* Styles and centers the main page heading */
+
+.aakriti-title {
+    		text-align: center;
+    		font-size: 40px;
+    		margin-bottom: 25px;
+   		 text-decoration: underline;
+}
+
+
+/* introduction easier to read with larger text and line spacing */
+
+.aakriti-textbox {
+    	font-size: 20px;
+    		line-height: 1.7;
+}
+
+
+
+
+/* Adds space between list items to improve readability */
+
+
+.aakriti-list li {
+    	margin-bottom: 12px;
+}
+
+
+
+/* Styles the password manager table with a cream background and rounded corners */
+
+.aakriti-table {
+    	width: 90%;
+    	margin: 25px auto;
+    	border-collapse: collapse;
+    	border-radius: 15px;
+    	overflow: hidden;
+    	box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+    	background-color: #FFFDD0;
+    	border: 4px solid #800000;
+    	font-family: "Times New Roman", serif;
+}
+
+.aakriti-table th {
+    	background-color: #800000;
+    	color: white;
+    	padding: 15px;
+    	border: 2px solid #D3968C;
+    	text-align: left;
+}
+
+.aakriti-table td {
+    	background-color: #FFFDD0;
+    	padding: 15px;
+    	border: 2px solid #A66B78;
+}
+
+
+/* Keeps the knight image positioned within the navigation area */
+
+.nav-knight {
+    	position: sticky;
+    	top: 20px;
+    	display: grid;
+    	justify-items: center;
+    	align-self: start;
+    	margin-top: 30px;
+}
+
+
+/* Controls the knight image size while keeping its proportions */
+
+.nav-knight img {
+    	width: 190px;
+    	height: auto;
+    	max-width: 100%;
+}
+
+
+
+/* Centers the video and limits its width to fit the content area */
+.aakriti-video {
+    	display: block;
+    	width: 80%;
+    	max-width: 700px;
+    	margin: 25px auto;
+    	border-radius: 12px;
+}
+/* Changing 200px to 300px makes each card wider, so fewer cards fit in one row before moving to the next row. */
+
+
+/* REPETITION: Uses the same grid structure and spacing for all four cards*/ 
+.cards {
+    	display: grid;
+    	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    	gap: 16px;
+}
+
+
+
+
+/* PROXIMITY: Groups each image, heading and description together in one card */
+/* REPETITION: Gives every card the same background, padding, rounded corners and shadow */
+
+.card {
+    	background-color: #FFFDD0;
+    	padding: 15px;
+    	border-radius: 12px;
+    	box-shadow: 0 3px 10px rgba(128,0,0,0.12);
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(128,0,0,0.2);
+}
+
+
+/* Makes card images fit inside their cards while keeping the full image visible */
+.card img {
+    	width: 100%;
+    	height: 160px;
+   	object-fit: contain;
+	background-color: #FFFDD0;
+    	object-position: center;
+    	border-radius: 8px;
+}
+
+
+/* Makes card images fit inside their cards while keeping the full image visible */
+
+.card h3 {
+    	color: #800000;
+}
+
+
+
+/* line spacing */
+.card p {
+    	line-height: 1.5;
+}
+
+/* Styles the footer with a matching background, white text and centered alignment */
+
+footer {
+    	background-color: #DCC6A8;
+    color: white;
+    	text-align: center;
+    	padding: 15px;
+}
+

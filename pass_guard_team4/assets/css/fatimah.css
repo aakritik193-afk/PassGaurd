@@ -1,0 +1,146 @@
+/* 
+  Name: Fatimah
+  Student ID: 428002320
+  Team: Team 4
+
+  My 4 Colours:
+  1. #1b263b (Dark Blue - header, footer, headings)
+  2. #3a6ea5 (Medium Blue - accents and buttons)
+  3. #f4f6f9 (Light Gray - page background)
+  4. #ffffff (White - cards and sidebar)
+*/
+
+/* Basic page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #1b263b;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Alignment: Centers the grid container and lines up the main column and sidebar edges */
+.container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Contrast: White text on a dark blue background makes the header easy to read */
+header {
+  grid-column: 1 / 3;
+  grid-row: 1;
+  background-color: #1b263b;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Header link button */
+header a {
+  color: #ffffff;
+  background-color: #3a6ea5;
+  padding: 8px 14px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 8px;
+}
+
+/* Main content goes in column 1, row 2 */
+main {
+  grid-column: 1 / 2;
+  grid-row: 2;
+}
+
+/* Intro box styling */
+.intro {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* 
+  Card grid: auto-fit fits as many 200px cards in a row as possible
+  if i change 200px to 300px, each card becomes wider so fewer cards fit on one row 
+  and they wrap onto the next row earlier when the screen gets narrower.
+*/
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+/* repetition: All cards share the same white background, padding, rounded corners, and top border */
+.card {
+  position: relative;
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 8px;
+  border-top: 4px solid #3a6ea5;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Finishing touch 1: Card moves up slightly on hover */
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* Finishing touch 2: Small badge in the top-right corner of each card */
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #3a6ea5;
+  color: #ffffff;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+/* Keeps all card images the same size */
+.card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+/* proximity: Heading stays close to its paragraph inside each card */
+.card h3 {
+  margin-top: 10px;
+  margin-bottom: 6px;
+}
+
+/* Sidebar goes in column 2, row 2 (right side of Option 2) */
+aside {
+  grid-column: 2 / 3;
+  grid-row: 2;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  align-self: start;
+}
+
+/* Space between checklist items */
+aside li {
+  margin-bottom: 8px;
+}
+
+/* Footer spans across both columns at the bottom */
+footer {
+  grid-column: 1 / 3;
+  grid-row: 3;
+  background-color: #1b263b;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* Footer link styling */
+footer a {
+  color: #ffffff;
+}
